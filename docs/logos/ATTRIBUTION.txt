@@ -1,0 +1,1 @@
+Car manufacturer logos from https://github.com/filippofilip95/car-logos-dataset (images sourced from Carlogos.org). Logos belong to their respective owners.

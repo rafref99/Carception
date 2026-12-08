@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; frame-src blob:; object-src 'none'">
+  <title>Carception</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./theme.js"></script>
+  <script defer src="./i18n.js"></script>
+  <script defer src="./pages-store.js"></script>
+  <script defer src="./attachment.js"></script>
+</head>
+<body>
+  <main class="attachment-view">
+    <header>
+      <a href="./">Carception</a>
+      <h1 id="file-name"></h1>
+      <a id="download" class="button-link" hidden></a>
+    </header>
+    <div id="file-view" aria-live="polite"></div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+Teil I recognition uses Tesseract.js 6.0.1 and Tesseract.js-core 6.0.0 (Apache License 2.0). Both WebAssembly bundles include the LSTM-only engine. The browser chooses the SIMD variant when supported. The original licenses and browser distribution notices accompany these files.
+
+Tesseract.js: https://github.com/naptha/tesseract.js/tree/v6.0.1
+Tesseract.js-core: https://github.com/naptha/tesseract.js-core/tree/v6.0.0
+Tesseract OCR: https://github.com/tesseract-ocr/tesseract
+
+The German language model is the upstream integer German LSTM data distributed as 4.0.0_best_int/deu.traineddata.gz in @tesseract.js-data/deu 1.0.0. The npm packaging declares MIT. The underlying Tesseract language data is distributed under Apache License 2.0.
+https://github.com/naptha/tessdata
+https://github.com/tesseract-ocr/tessdata_best
